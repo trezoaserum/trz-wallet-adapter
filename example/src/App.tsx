@@ -6,7 +6,7 @@ import {
   SystemProgram,
   Transaction,
   clusterApiUrl,
-} from '@solana/web3.js';
+} from '@trezoa/web3.js';
 
 function toHex(buffer: Buffer) {
   return Array.prototype.map
@@ -30,7 +30,7 @@ function App(): React.ReactElement {
   const injectedWallet = useMemo(() => {
     try {
       return new Wallet(
-        (window as unknown as { solana: unknown }).solana,
+        (window as unknown as { trezoa: unknown }).trezoa,
         network,
       );
     } catch (e) {

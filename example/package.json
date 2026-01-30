@@ -1,5 +1,5 @@
 {
-  "name": "sol-wallet-adapter-example",
+  "name": "trz-wallet-adapter-example",
   "homepage": ".",
   "version": "0.0.0",
   "private": true,
@@ -10,7 +10,7 @@
     "eject": "react-scripts eject"
   },
   "dependencies": {
-    "@project-serum/sol-wallet-adapter": "link:..",
+    "@trezoa-serum/trz-wallet-adapter": "link:..",
     "cross-env": "^7.0.3",
     "react": "^17.0.2",
     "react-dom": "^17.0.2",
